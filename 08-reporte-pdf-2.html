@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html><head><style>
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<meta charset="utf-8"><title>IGPScan · Reporte PDF solicitud 2</title><style>
+.igp-progress{animation:igpprog 3.4s linear forwards;}
+@keyframes igpprog{from{width:30%}to{width:100%}}
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>x-dc{display:none!important}</style>
+<style></style><style>html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style><link rel="preconnect" href="https://fonts.googleapis.com" data-dc-tpl="1"><link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&amp;display=swap" rel="stylesheet" data-dc-tpl="2"><style data-dc-tpl="3">
+html,body{margin:0;padding:0;background:#EEF1F5;}
+*{box-sizing:border-box;}
+a{color:#1F6FD1;text-decoration:none;}
+a:hover{color:#0B2A4A;text-decoration:underline;}
+@keyframes igpspin{to{transform:rotate(360deg);}}
+input:focus,textarea:focus{outline:2px solid #1F6FD1;outline-offset:-1px;}
+</style></head>
+<body>
+<div id="dc-root"><div class="sc-host" data-sc-name="08-reporte-pdf-2"><div data-dc-tpl="4" style="height: 100vh; min-width: 980px; min-height: 640px; display: flex; flex-direction: column; font-family: Calibri, Carlito, &quot;Segoe UI&quot;, sans-serif; color: rgb(11, 42, 74); background: rgb(238, 241, 245); font-size: 15px; position: relative; overflow: hidden;">
+
+  <div data-dc-tpl="5" style="height: 34px; flex: 0 0 auto; background: rgb(7, 29, 52); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: space-between; padding: 0px 0px 0px 14px; font-size: 13px;">
+    <div data-dc-tpl="6" style="display: flex; align-items: center; gap: 8px;">
+      <div data-dc-tpl="7" style="width: 12px; height: 12px; border-radius: 3px; background: rgb(31, 111, 209);"></div>
+      <span data-dc-tpl="8">IGPScan</span>
+    </div>
+    <div data-dc-tpl="9" style="display: flex; height: 100%;">
+      <div data-dc-tpl="10" style="width: 46px; display: flex; align-items: center; justify-content: center;"><div data-dc-tpl="11" style="width: 10px; height: 1px; background: rgb(201, 214, 230);"></div></div>
+      <div data-dc-tpl="12" style="width: 46px; display: flex; align-items: center; justify-content: center;"><div data-dc-tpl="13" style="width: 10px; height: 10px; border: 1px solid rgb(201, 214, 230);"></div></div>
+      <div data-dc-tpl="14" class="scp0" style="width: 46px; display: flex; align-items: center; justify-content: center; color: rgb(201, 214, 230); font-size: 15px;">✕</div>
+    </div>
+  </div>
+
+  <div data-dc-tpl="15" style="flex: 1 1 0%; min-height: 0px; display: flex;">
+
+    <aside data-dc-tpl="16" style="width: 236px; flex: 0 0 auto; background: rgb(11, 42, 74); color: rgb(255, 255, 255); display: flex; flex-direction: column; padding: 24px 14px 18px;">
+      <div data-dc-tpl="17" style="padding: 0px 10px 28px;">
+        <div data-dc-tpl="18" style="font-size: 26px; font-weight: 700; letter-spacing: 0.2px;">IGP<span data-dc-tpl="19" style="color: rgb(111, 168, 240);">Scan</span></div>
+        <div data-dc-tpl="20" style="font-size: 13px; color: rgb(159, 179, 202); margin-top: 2px;">Análisis de archivos y enlaces</div>
+      </div>
+      <nav data-dc-tpl="21" style="display: flex; flex-direction: column; gap: 4px;">
+        <div data-dc-tpl="22" onclick="location.href='01-inicio.html'" role="link" tabindex="0" onkeydown="if(event.key==='Enter'){this.click()}" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 6px; cursor: pointer; font-size: 16px; background: transparent; color: rgb(201, 214, 230);">
+          <svg data-dc-tpl="23" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path data-dc-tpl="24" d="M3 9.5L10 3.5l7 6V17h-5v-4.5H8V17H3z"></path></svg>
+          <span data-dc-tpl="25">Inicio</span>
+        </div>
+        <div data-dc-tpl="26" onclick="location.href='05-historial.html'" role="link" tabindex="0" onkeydown="if(event.key==='Enter'){this.click()}" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 6px; cursor: pointer; font-size: 16px; background: transparent; color: rgb(201, 214, 230);">
+          <svg data-dc-tpl="27" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle data-dc-tpl="28" cx="10" cy="10" r="7"></circle><path data-dc-tpl="29" d="M10 6v4l3 2"></path></svg>
+          <span data-dc-tpl="30">Historial</span>
+        </div>
+        <div data-dc-tpl="31" onclick="location.href='06-configuracion.html'" role="link" tabindex="0" onkeydown="if(event.key==='Enter'){this.click()}" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 6px; cursor: pointer; font-size: 16px; background: transparent; color: rgb(201, 214, 230);">
+          <svg data-dc-tpl="32" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path data-dc-tpl="33" d="M3 6h14M3 14h14"></path><circle data-dc-tpl="34" cx="7" cy="6" r="2" fill="#0B2A4A"></circle><circle data-dc-tpl="35" cx="13" cy="14" r="2" fill="#0B2A4A"></circle></svg>
+          <span data-dc-tpl="36">Configuración</span>
+        </div>
+      </nav>
+      <div data-dc-tpl="37" style="height: 1px; background: rgb(28, 64, 104); margin: 18px 10px;"></div>
+      <div data-dc-tpl="38" title="Modo OTIC" onclick="location.href='07-bandeja-otic.html'" role="link" tabindex="0" onkeydown="if(event.key==='Enter'){this.click()}" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 6px; font-size: 16px; cursor: pointer; background: rgb(31, 111, 209); color: rgb(255, 255, 255);">
+        <svg data-dc-tpl="39" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path data-dc-tpl="40" d="M10 2.5l6 2.5v5c0 3.8-2.6 6.4-6 7.5-3.4-1.1-6-3.7-6-7.5V5z"></path></svg>
+        <div data-dc-tpl="41" style="flex: 1 1 0%; display: flex; flex-direction: column; line-height: 1.15;">
+          <span data-dc-tpl="42">Modo OTIC</span>
+          <span data-dc-tpl="43" style="font-size: 12px; color: rgb(159, 179, 202);">Solo personal de la OTIC</span>
+        </div>
+        
+          <span data-dc-tpl="45" style="min-width: 22px; height: 22px; padding: 0px 6px; border-radius: 11px; background: rgb(255, 255, 255); color: rgb(11, 42, 74); font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center;"><span class="sc-interp">2</span></span>
+        
+        
+      </div>
+      <div data-dc-tpl="48" style="flex: 1 1 0%;"></div>
+      <div data-dc-tpl="49" style="display: flex; align-items: center; gap: 10px; padding: 12px 10px 0px; border-top: 1px solid rgb(28, 64, 104);">
+        <div data-dc-tpl="50" style="width: 32px; height: 32px; border-radius: 16px; background: rgb(31, 111, 209); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px;"><span class="sc-interp">LT</span></div>
+        <div data-dc-tpl="51" style="line-height: 1.2;">
+          <div data-dc-tpl="52" style="font-size: 14px;"><span class="sc-interp">Luis Torres</span></div>
+          <div data-dc-tpl="53" style="font-size: 12px; color: rgb(159, 179, 202);"><span class="sc-interp">OTIC</span></div>
+        </div>
+      </div>
+    </aside>
+
+    <main data-dc-tpl="54" style="flex: 1 1 0%; min-width: 0px; overflow: auto; padding: 40px 48px;">
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+        <div data-dc-tpl="217" style="max-width: 820px; margin: 0px auto;">
+          <div data-dc-tpl="218" style="color: rgb(31, 111, 209); cursor: pointer; margin-bottom: 14px; font-size: 15px;">← Volver a la bandeja</div>
+          <h1 data-dc-tpl="219" style="font-size: 30px; margin: 0px 0px 22px;">Revisar solicitud</h1>
+          <div data-dc-tpl="220" style="background: rgb(255, 255, 255); border-radius: 10px; padding: 22px 32px; box-shadow: rgba(11, 42, 74, 0.08) 0px 1px 3px; margin-bottom: 16px; display: grid; grid-template-columns: auto minmax(0px, 1fr); gap: 10px 24px; font-size: 15px;">
+            <span data-dc-tpl="221" style="color: rgb(79, 98, 120);">Solicitante</span><span data-dc-tpl="222"><b data-dc-tpl="223"><span class="sc-interp">Carlos Ramos</span></b> · <span class="sc-interp">Recursos Humanos</span></span>
+            <span data-dc-tpl="224" style="color: rgb(79, 98, 120);">Enviada</span><span data-dc-tpl="225"><span class="sc-interp">03/12/2026 17:10</span></span>
+            <span data-dc-tpl="226" style="color: rgb(79, 98, 120);">Motivo</span><span data-dc-tpl="227" style="line-height: 1.45;"><span class="sc-interp">Es la plataforma de capacitación contratada para el personal nuevo.</span></span>
+          </div>
+          <div data-dc-tpl="228" style="background: rgb(255, 255, 255); border-radius: 10px; box-shadow: rgba(11, 42, 74, 0.08) 0px 1px 3px; overflow: hidden;">
+            <div data-dc-tpl="229" style="display: flex; justify-content: space-between; align-items: center; padding: 14px 32px; border-bottom: 1px solid rgb(227, 232, 239);">
+              <span data-dc-tpl="230" style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.8px; color: rgb(79, 98, 120);">Reporte del análisis</span>
+              <span data-dc-tpl="231" style="color: rgb(31, 111, 209); font-size: 14px; font-weight: 700; cursor: pointer;">Ver PDF</span>
+            </div>
+            <div data-dc-tpl="232" style="display: flex; gap: 28px; padding: 26px 32px; align-items: center; border-bottom: 1px solid rgb(227, 232, 239);">
+              <div data-dc-tpl="233" style="width: 92px; height: 92px; flex: 0 0 auto; border-radius: 46px; background: rgb(30, 142, 78); color: rgb(255, 255, 255); display: flex; align-items: baseline; justify-content: center; padding-top: 18px;">
+                <span data-dc-tpl="234" style="font-size: 46px; font-weight: 700; line-height: 1;"><span class="sc-interp">3</span></span><span data-dc-tpl="235" style="font-size: 16px; opacity: 0.85;">/10</span>
+              </div>
+              <div data-dc-tpl="236" style="flex: 1 1 0%; min-width: 0px;">
+                <div data-dc-tpl="237" style="font-size: 22px; font-weight: 700; margin-bottom: 6px;"><span class="sc-interp">Sin amenazas detectadas</span></div>
+                <p data-dc-tpl="238" style="margin: 0px; font-size: 15px; line-height: 1.5; color: rgb(43, 66, 92);"><span class="sc-interp">Ningún motor de seguridad marcó este enlace. El dominio tiene buena reputación y no se encontró contenido malicioso en la página.</span></p>
+              </div>
+            </div>
+            <div data-dc-tpl="239" style="display: grid; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); gap: 10px 40px; padding: 20px 32px 24px; font-size: 15px;">
+              <div data-dc-tpl="240" style="display: flex; justify-content: space-between; gap: 12px;"><span data-dc-tpl="241" style="color: rgb(79, 98, 120);">Enlace</span><span data-dc-tpl="242" style="font-weight: 700; word-break: break-all; text-align: right;"><span class="sc-interp">https://aula.capacitapro.com</span></span></div>
+              
+                <div data-dc-tpl="244" style="display: flex; justify-content: space-between; gap: 12px;"><span data-dc-tpl="245" style="color: rgb(79, 98, 120);"><span class="sc-interp">Motores antivirus</span></span><span data-dc-tpl="246"><span class="sc-interp">0 de 70 lo marcan</span></span></div>
+              
+                <div data-dc-tpl="244" style="display: flex; justify-content: space-between; gap: 12px;"><span data-dc-tpl="245" style="color: rgb(79, 98, 120);"><span class="sc-interp">Reputación del dominio</span></span><span data-dc-tpl="246"><span class="sc-interp">Buena</span></span></div>
+              
+                <div data-dc-tpl="244" style="display: flex; justify-content: space-between; gap: 12px;"><span data-dc-tpl="245" style="color: rgb(79, 98, 120);"><span class="sc-interp">Antigüedad del dominio</span></span><span data-dc-tpl="246"><span class="sc-interp">6 años</span></span></div>
+              
+            </div>
+          </div>
+          <div data-dc-tpl="247" style="display: flex; justify-content: flex-end; gap: 12px; margin-top: 22px;">
+            <button data-dc-tpl="248" style="height: 44px; padding: 0px 24px; border: 1px solid rgb(198, 40, 40); border-radius: 6px; background: rgb(255, 255, 255); color: rgb(198, 40, 40); font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer;">Rechazar</button>
+            <button data-dc-tpl="249" style="height: 44px; padding: 0px 28px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 6px; background: rgb(31, 111, 209); color: rgb(255, 255, 255); font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer;">Aprobar</button>
+          </div>
+        </div>
+      
+
+    </main>
+  </div>
+
+  
+
+  
+    <div data-dc-tpl="255" style="position: absolute; inset: 0px; background: rgba(7, 29, 52, 0.55); display: flex; flex-direction: column; align-items: center; padding: 30px; overflow: auto; z-index: 20;">
+      <div data-dc-tpl="256" style="width: 595px; max-width: 100%; display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; color: rgb(255, 255, 255);">
+        <span data-dc-tpl="257" style="font-size: 15px;">Reporte PDF — vista previa</span>
+        <div data-dc-tpl="258" style="display: flex; gap: 10px;">
+          <button data-dc-tpl="259" onclick="location.href='08-revisar-solicitud-2.html'" style="height: 36px; padding: 0px 16px; border: 1px solid rgb(159, 179, 202); border-radius: 6px; background: transparent; color: rgb(255, 255, 255); font-family: inherit; font-size: 15px; cursor: pointer;">Cerrar</button>
+          <button data-dc-tpl="260" onclick="window.print()" style="height: 36px; padding: 0px 18px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 6px; background: rgb(31, 111, 209); color: rgb(255, 255, 255); font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer;">Guardar PDF</button>
+        </div>
+      </div>
+      <div data-dc-tpl="261" style="width: 595px; max-width: 100%; flex: 0 0 auto; background: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.3) 0px 10px 30px; font-size: 13px;">
+        <div data-dc-tpl="262" style="background: rgb(11, 42, 74); color: rgb(255, 255, 255); padding: 22px 36px; display: flex; justify-content: space-between; align-items: center;">
+          <span data-dc-tpl="263" style="font-size: 22px; font-weight: 700;">IGP<span data-dc-tpl="264" style="color: rgb(111, 168, 240);">Scan</span></span>
+          <span data-dc-tpl="265" style="font-size: 12px; color: rgb(201, 214, 230);">Reporte de análisis · N.º <span class="sc-interp">1042</span></span>
+        </div>
+        <div data-dc-tpl="266" style="padding: 28px 36px 34px;">
+          <div data-dc-tpl="267" style="display: flex; gap: 20px; align-items: center; padding-bottom: 20px; border-bottom: 1px solid rgb(227, 232, 239);">
+            <div data-dc-tpl="268" style="width: 72px; height: 72px; flex: 0 0 auto; border-radius: 36px; background: rgb(30, 142, 78); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 700;"><span class="sc-interp">3</span></div>
+            <div data-dc-tpl="269">
+              <div data-dc-tpl="270" style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: rgb(79, 98, 120);">Nivel de riesgo <span class="sc-interp">3</span>/10 · <span class="sc-interp">Sin amenazas</span></div>
+              <div data-dc-tpl="271" style="font-size: 20px; font-weight: 700;"><span class="sc-interp">Sin amenazas detectadas</span></div>
+            </div>
+          </div>
+          <div data-dc-tpl="272" style="display: grid; grid-template-columns: 120px minmax(0px, 1fr); gap: 8px 16px; padding: 18px 0px; border-bottom: 1px solid rgb(227, 232, 239);">
+            <span data-dc-tpl="273" style="color: rgb(79, 98, 120);">Analizado</span><span data-dc-tpl="274" style="word-break: break-all;"><span class="sc-interp">https://aula.capacitapro.com</span></span>
+            <span data-dc-tpl="275" style="color: rgb(79, 98, 120);">Tipo</span><span data-dc-tpl="276"><span class="sc-interp">Enlace</span></span>
+            <span data-dc-tpl="277" style="color: rgb(79, 98, 120);">Fecha</span><span data-dc-tpl="278"><span class="sc-interp">03/12/2026 17:06</span></span>
+          </div>
+          <div data-dc-tpl="279" style="padding: 18px 0px; border-bottom: 1px solid rgb(227, 232, 239);">
+            <div data-dc-tpl="280" style="font-weight: 700; margin-bottom: 6px;">Explicación</div>
+            <p data-dc-tpl="281" style="margin: 0px; line-height: 1.5;"><span class="sc-interp">Ningún motor de seguridad marcó este enlace. El dominio tiene buena reputación y no se encontró contenido malicioso en la página.</span></p>
+          </div>
+          <div data-dc-tpl="282" style="padding-top: 18px; display: grid; grid-template-columns: minmax(0px, 1fr) auto; gap: 8px 16px;">
+            
+              <span data-dc-tpl="284" style="color: rgb(79, 98, 120);"><span class="sc-interp">Motores antivirus</span></span><span data-dc-tpl="285"><span class="sc-interp">0 de 70 lo marcan</span></span>
+            
+              <span data-dc-tpl="284" style="color: rgb(79, 98, 120);"><span class="sc-interp">Reputación del dominio</span></span><span data-dc-tpl="285"><span class="sc-interp">Buena</span></span>
+            
+              <span data-dc-tpl="284" style="color: rgb(79, 98, 120);"><span class="sc-interp">Antigüedad del dominio</span></span><span data-dc-tpl="285"><span class="sc-interp">6 años</span></span>
+            
+          </div>
+          <div data-dc-tpl="286" style="margin-top: 34px; font-size: 11px; color: rgb(122, 139, 160);">Generado por IGPScan · <span class="sc-interp">03/12/2026 17:06</span></div>
+        </div>
+      </div>
+    </div>
+  
+
+  </div></div></div>
+
+
+
+<script>setTimeout(function(){document.querySelectorAll('[data-igp-toast]').forEach(function(e){e.remove()})},3200)</script></body></html>
