@@ -174,4 +174,12 @@ input:focus,textarea:focus{outline:2px solid #1F6FD1;outline-offset:-1px;}
 
 
 
-<script>setTimeout(function(){document.querySelectorAll('[data-igp-toast]').forEach(function(e){e.remove()})},3200)</script></body></html>
+<script>setTimeout(function(){document.querySelectorAll('[data-igp-toast]').forEach(function(e){e.remove()})},3200)</script><!-- igp-fix --><script>(function(){
+var go=function(){location.href='02-analizando.html'};
+var dz=document.querySelector('[data-dc-tpl="65"]'), fi=document.querySelector('input[type=file]'), url=document.querySelector('input[data-dc-tpl="82"]');
+if(dz&&fi){dz.addEventListener('click',function(e){if(e.target!==fi)fi.click()});fi.addEventListener('change',function(){if(fi.files.length)go()});
+dz.addEventListener('dragover',function(e){e.preventDefault();dz.style.borderColor='#1F6FD1'});
+dz.addEventListener('dragleave',function(){dz.style.borderColor=''});
+dz.addEventListener('drop',function(e){e.preventDefault();go()});}
+if(url){url.addEventListener('keydown',function(e){if(e.key==='Enter')go()});}
+})();</script></body></html>
